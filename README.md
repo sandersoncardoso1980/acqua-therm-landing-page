@@ -10,6 +10,6 @@ Landing page de alta conversão da **Acqua Therm — Escola de Natação**, em E
 ## Deploy na Vercel
 
 1. No painel da Vercel, clique em **Add New → Project**.
-2. Importe este repositório (`acqua-therm-landing-page`).
+2. Importe este repositório.
 3. Não é preciso configurar build: é um site estático com um único `index.html`.
 4. Clique em **Deploy**.
